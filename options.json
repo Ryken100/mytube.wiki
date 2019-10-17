@@ -8,9 +8,9 @@
     "exclude": [],
     "order": []
   },
-  "separator": ":-",
+  "separator": "%3A-",
   "linkTemplate": "./%s",
   "menuFile": "_Sidebar.md",
   "multilang": false,
-  "menuOnly": false
+  "menuOnly": true
 }
