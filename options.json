@@ -7,7 +7,7 @@
   "rules": {
     "exclude": [],
     "order": [
-      "Open-URLs-in-myTube.md"
+      "Home.md"
     ]
   },
   "separator": "_",
