@@ -1,0 +1,24 @@
+<p>Too much of a hassle to copy links into myTube! all the time? No worries some third-party developers got you covered with their tools and addons, we listed some here for you:</p>
+<h2 id="browser-extensions">Browser extensions</h2>
+<h3 id="google-chrome-opera">Google Chrome / Opera</h3>
+<ul>
+<li><a href="https://chrome.google.com/webstore/detail/mytube-companion/cgapamkaldokecljkpcfcchlpclmokmc">myTube-Companion</a> by <a href="https://github.com/Arlodotexe">Arlodotexe</a></li>
+<li><a href="https://chrome.google.com/webstore/detail/uwp-companion/egfgdliklfgpmdjfofbmhmoejdhehani">UWP-Companion</a> by [Arlodotexe](<a href="https://github.com/UWPCommunity/UWP-Companion)">https://github.com/UWPCommunity/UWP-Companion)</a> (Successor of &quot;myTube-Companion&quot;)</li>
+</ul>
+<h3 id="mozilla-firefox">Mozilla Firefox</h3>
+<ul>
+<li><a href="https://addons.mozilla.org/en-US/firefox/addon/mytube-companion/">myTube-Companion</a> by <a href="https://github.com/Arlodotexe/mytube-companion">Arlodotexe</a></li>
+</ul>
+<h3 id="microsoft-edge">Microsoft Edge</h3>
+<ul>
+<li><a href="https://www.microsoft.com/en-us/p/mytube-companion/9p8jg4zs3pw2">myTube-Companion</a> by <a href="https://github.com/Arlodotexe/mytube-companion">Arlodotexe</a></li>
+</ul>
+<!-- ## Userscripts -->
+
+<h2 id="system-wide">System-wide</h2>
+<h3 id="browser-selector">Browser Selector</h3>
+<p>With the app <a href="https://github.com/DanTup/BrowserSelector">Browser Selector</a> by [DanTup](<a href="https://github.com/DanTup)">https://github.com/DanTup)</a> you can make almost every app on your Windows system open YouTube URLs in myTube without going the extra mile through a web browser with a companion app. Just install it with the help of the <a href="https://github.com/DanTup/BrowserSelector#setting-up">instructions on github</a> and add the following stuff to your <code>BrowserSelector.ini</code>:</p>
+<pre><code class="language-ini">[browsers]
+mytube = mytube:link={url}
+[urls]
+/^.*(youtube\.[a-z]{0,4})|^.*(youtu\.be)/ = mytube</code></pre>

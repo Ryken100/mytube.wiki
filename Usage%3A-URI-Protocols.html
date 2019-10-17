@@ -1,0 +1,62 @@
+<h2 id="supported-protocols">Supported protocols</h2>
+<ul>
+<li><code>mytube:</code></li>
+<li><code>rykentube:</code></li>
+<li><code>youtube:</code></li>
+</ul>
+<h2 id="argument-table">Argument table</h2>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th><code>ID</code> (playlist)</th>
+<th><code>ID</code> (video)</th>
+<th><code>ID</code> (channel)</th>
+<th><code>PlaylistID</code></th>
+<th><code>Position</code></th>
+<th><code>Link</code></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>PlayVideo</td>
+<td>| ✅ (required)</td>
+<td>| ✅ (optional)</td>
+<td>✅ (optional)</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Playlist</td>
+<td>✅ (required)</td>
+<td>|</td>
+<td>|</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Channel</td>
+<td>|</td>
+<td>✅ (required)</td>
+<td>|</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>|</td>
+<td>|</td>
+<td>|</td>
+<td>✅ (optional)</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table>
+<h2 id="examples">Examples</h2>
+<ul>
+<li><code>mytube:PlayVideo?ID=dQw4w9WgXcQ&amp;PlaylistID=PL-d3foUN-xzmgWeYgcwIjOy9Xjq8smc4J&amp;Position=60</code> (Starts video &quot;Rick Astley - Never Gonna Give You Up (Video)&quot; in playlist &quot;Get rickrolled&quot; at 1:00 in myTube!)</li>
+<li><code>rykentube:Channel?ID=UCuAXFkgsw1L7xaCfnd5JJOw</code> (Shows channel &quot;Official Rick Astley&quot; in myTube!)</li>
+<li><code>mytube://</code> (Just opens/focuses myTube!)</li>
+</ul>

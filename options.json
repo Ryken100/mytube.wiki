@@ -6,13 +6,11 @@
   },
   "rules": {
     "exclude": [],
-    "order": [
-      "Home.md"
-    ]
+    "order": []
   },
-  "separator": "_",
+  "separator": ":-",
   "linkTemplate": "./%s",
   "menuFile": "_Sidebar.md",
   "multilang": false,
-  "menuOnly": true
+  "menuOnly": false
 }
