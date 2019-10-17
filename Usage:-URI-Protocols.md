@@ -5,12 +5,12 @@
 
 ## Argument table
 
-|  Command  	| `ID` (playlist) 	| `ID` (video) 	| `ID` (channel) 	| `PlaylistID` 	| `Position` 	| `Link` 	|
-|-----------	|-----------------	|--------------	|----------------	|--------------	|------------	|--------	|
-| PlayVideo 	|                 	| ✅            	|                	| ✅            	| ✅          	|        	|
-| Playlist  	| ✅               	|              	|                	|              	|            	|        	|
-| Channel   	|                 	|              	| ✅              	|              	|            	|        	|
-|           	|                 	|              	|                	|              	|            	| ✅      	|
+|  Command  	| `ID` (playlist) 	| `ID` (video) 	| `ID` (channel) 	| `PlaylistID` 	| `Position`   	| `Link`       	|
+|-----------	|-----------------	|--------------	|----------------	|--------------	|--------------	|--------------	|
+| PlayVideo 	|                 	| ✅ (required) 	|                	| ✅ (optional) 	| ✅ (optional) 	|              	|
+| Playlist  	| ✅ (required)    	|              	|                	|              	|              	|              	|
+| Channel   	|                 	|              	| ✅ (required)   	|              	|              	|              	|
+|           	|                 	|              	|                	|              	|              	| ✅ (optional) 	|
 
 ## Examples
 
