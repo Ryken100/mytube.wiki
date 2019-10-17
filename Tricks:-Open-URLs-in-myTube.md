@@ -15,7 +15,7 @@ Too much of a hassle to copy links into myTube! all the time? No worries some th
 
 - [myTube-Companion](https://www.microsoft.com/en-us/p/mytube-companion/9p8jg4zs3pw2) by [Arlodotexe](https://github.com/Arlodotexe/mytube-companion)
 
-## Userscripts
+<!-- ## Userscripts -->
 
 ## System-wide
 
