@@ -1,5 +1,5 @@
   * [Home](./Home)
-  * Tricks
+  * [Tricks](./Tricks)
     * [Open URLs in myTube](./Tricks:-Open-URLs-in-myTube)
-  * Usage
+  * [Usage](./Usage)
     * [URI Protocols](./Usage:-URI-Protocols)
