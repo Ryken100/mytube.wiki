@@ -1,0 +1,1 @@
+[![Discord](https://img.shields.io/discord/473391901429596170?label=Discord&style=for-the-badge)](https://discordapp.com/invite/a3bgvpd) ![](https://img.shields.io/github/stars/ryken100/mytube?style=for-the-badge) ![](https://img.shields.io/github/watchers/ryken100/mytube?style=for-the-badge) ![](https://img.shields.io/github/issues-raw/ryken100/mytube?style=for-the-badge)
